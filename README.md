@@ -1,6 +1,6 @@
 # Kafka Orders Demo (Spring Boot 4.1 + Apache Kafka 4.2 KRaft)
 
-Companion demo repository for **[Apache Kafka 4.2 (KRaft) with Spring Boot: Part 1 — Practical Basics](https://illia.litv.ca/blog/apache-kafka-basics-with-spring-boot/)**.
+Companion demo repository for **[Apache Kafka 4.2 (KRaft) with Spring Boot: Part 1 — Practical Basics](https://illia.litv.ca/blog/apache-kafka-basics-with-spring-boot-part-1/)**.
 
 An HTTP request to `POST /api/orders` validates the payload, assigns an `orderId` if omitted, publishes an `OrderPlacedEvent` keyed by `customerId` to the 3-partition `orders` topic, and immediately returns `202 Accepted`. A `@KafkaListener` consumer in the `order-processors` group logs each received event alongside its partition and offset.
 
